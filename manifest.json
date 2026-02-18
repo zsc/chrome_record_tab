@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Audio Recorder",
+  "version": "0.1.0",
+  "description": "Record the current tab's audio and download it as a WebM/Opus file.",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_title": "Record tab audio"
+  },
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "permissions": ["activeTab", "tabCapture", "offscreen", "downloads"]
+}
+
